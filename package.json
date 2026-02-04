@@ -1,0 +1,54 @@
+{
+  "name": "comer_sano",
+  "version": "1.0.0",
+  "description": "RAG Nutricional - Consulta evidencia científica nutricional",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:setup": "echo 'Run SQL in Supabase Dashboard'",
+    "ingest": "tsx scripts/ingest.ts",
+    "test:rag": "tsx scripts/test-rag.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sebaUC/comer_sano.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sebaUC/comer_sano/issues"
+  },
+  "homepage": "https://github.com/sebaUC/comer_sano#readme",
+  "dependencies": {
+    "@radix-ui/react-accordion": "^1.2.12",
+    "@radix-ui/react-slot": "^1.2.4",
+    "@supabase/supabase-js": "^2.93.3",
+    "@tailwindcss/postcss": "^4.1.18",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "next": "^14.2.35",
+    "openai": "^6.17.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss-animate": "^1.0.7",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "^19.2.10",
+    "autoprefixer": "^10.4.24",
+    "dotenv": "^17.2.3",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^16.1.6",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
